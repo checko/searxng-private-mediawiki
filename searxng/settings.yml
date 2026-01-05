@@ -11,6 +11,7 @@ engines:
     engine: mediawiki
     base_url: 'http://192.168.147.188'
     api_path: '/api.php'
+    search_type: text
     categories: general
     weight: 2.0
     disabled: false
