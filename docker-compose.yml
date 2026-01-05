@@ -12,4 +12,6 @@ services:
     environment:
       - PUID=1000
       - PGID=1000
+      - SEARXNG_SECRET_KEY=${SEARXNG_SECRET_KEY}
+      - MEDIAWIKI_URL=${MEDIAWIKI_URL}
 
