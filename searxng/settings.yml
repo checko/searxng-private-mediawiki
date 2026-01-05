@@ -6,3 +6,10 @@ search:
   formats:
     - json
     - html
+engines:
+  - name: my_private_wiki
+    engine: mediawiki
+    base_url: 'http://192.168.147.188/'
+    categories: general
+    weight: 2.0
+    disabled: false
