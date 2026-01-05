@@ -7,9 +7,11 @@ search:
     - json
     - html
 engines:
-  - name: my_private_wiki
+  - name: privatewiki
     engine: mediawiki
-    base_url: 'http://192.168.147.188/'
+    base_url: 'http://192.168.147.188'
+    api_path: '/api.php'
     categories: general
     weight: 2.0
     disabled: false
+    enable_http: true

@@ -8,6 +8,7 @@ services:
       - "8081:8080"
     volumes:
       - ./searxng:/etc/searxng
+      - ./searxng/mediawiki_custom.py:/usr/local/searxng/searx/engines/mediawiki.py
     environment:
       - PUID=1000
       - PGID=1000
