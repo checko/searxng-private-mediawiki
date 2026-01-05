@@ -10,8 +10,8 @@ services:
       - ./searxng:/etc/searxng
       - ./searxng/mediawiki_custom.py:/usr/local/searxng/searx/engines/mediawiki.py
     environment:
-      - PUID=1000
-      - PGID=1000
+      - PUID=${SEARXNG_PUID:-1000}
+      - PGID=${SEARXNG_PGID:-1000}
       - SEARXNG_SECRET_KEY=${SEARXNG_SECRET_KEY}
       - MEDIAWIKI_URL=${MEDIAWIKI_URL}
 
