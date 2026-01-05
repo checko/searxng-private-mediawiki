@@ -1,6 +1,6 @@
 use_default_settings: true
 server:
-  secret_key: "abcdefg12345"
+  secret_key: "${SEARXNG_SECRET_KEY}"
   bind_address: "0.0.0.0"
 search:
   formats:
@@ -9,7 +9,7 @@ search:
 engines:
   - name: privatewiki
     engine: mediawiki
-    base_url: 'http://192.168.147.188'
+    base_url: "${MEDIAWIKI_URL}"
     api_path: '/api.php'
     search_type: text
     categories: general
