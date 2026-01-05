@@ -1,0 +1,14 @@
+version: '3.7'
+services:
+  redis:
+    image: "redis:alpine"
+  searxng:
+    image: searxng/searxng:latest
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./searxng:/etc/searxng
+    environment:
+      - PUID=1000
+      - PGID=1000
+

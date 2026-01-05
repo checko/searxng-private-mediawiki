@@ -1,0 +1,8 @@
+use_default_settings: true
+server:
+  secret_key: "abcdefg12345"
+  bind_address: "0.0.0.0"
+search:
+  formats:
+    - json
+    - html
